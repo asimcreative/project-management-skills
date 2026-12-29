@@ -1,0 +1,84 @@
+{
+  "name": "project-management-skills",
+  "title": "Project Management Skills",
+  "headline": "project managers who need a charter, a WBS, a critical path schedule, a risk register, earned value and honest status reports",
+  "description": "Project management agent skills: WBS, critical path, risk, EVM, RACI",
+  "intro": "Project Management Skills is a free, open-source collection of 20 agent skills for project managers, covering the whole project life cycle from charter to close-out: scope statements, work breakdown structures (WBS), PERT estimates, critical path schedules, budgets, risk registers, RACI matrices, change requests, earned value (EVM), RAG status reports and lessons learned. Each skill is a SKILL.md file that teaches an agent the questions to ask, the order of work, the formulas with worked examples, the traps and the checks for one project management task. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
+  "audience": "For project managers, team leads, freelancers and agency owners who run projects for clients or inside a company, and for people who became the project manager without the title. You get skills that turn a loose idea into an approved charter, break scope into work that can be estimated and scheduled, find the critical path, keep a risk register that actually triggers action, handle change requests without fights, write status reports that tell the truth, and close projects cleanly. The agent drafts and checks; you decide what is sent, approved or changed.",
+  "accent": "#1f4a5c",
+  "category": "productivity",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "project-management",
+    "project-planning",
+    "project-manager",
+    "risk-management",
+    "risk-register",
+    "work-breakdown-structure",
+    "critical-path",
+    "earned-value-management",
+    "status-report",
+    "raci-matrix",
+    "stakeholder-management",
+    "project-charter",
+    "gantt",
+    "lessons-learned",
+    "pmo"
+  ],
+  "tryFirst": [
+    {
+      "problem": "We have an idea and a sponsor. How do I get it approved as a real project?",
+      "skill": "project-charter-writer"
+    },
+    {
+      "problem": "The client keeps adding things and nobody agrees what we promised.",
+      "skill": "scope-statement-writer"
+    },
+    {
+      "problem": "I have a task list with estimates. When will we actually finish?",
+      "skill": "critical-path-schedule"
+    },
+    {
+      "problem": "I need to tell the sponsor we are behind without it blowing up.",
+      "skill": "status-report-writer"
+    },
+    {
+      "problem": "We are going to miss the deadline. What are my real options?",
+      "skill": "schedule-recovery-plan"
+    },
+    {
+      "problem": "I just took over a project halfway and something feels off.",
+      "skill": "project-health-check"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the critical path in project management?",
+      "a": "It is the longest chain of dependent tasks from start to finish, and it sets the earliest possible end date. Tasks on it have zero total float, so any delay to them delays the project unless something else changes."
+    },
+    {
+      "q": "What is the difference between a risk and an issue?",
+      "a": "A risk is something that may happen and would affect the project; an issue is something that has already happened or is certain. Risks go in the risk register with responses and triggers, and issues go in the issue log with an owner and a dated next action."
+    },
+    {
+      "q": "How do you calculate a PERT estimate?",
+      "a": "Ask for an optimistic (O), a most likely (M) and a pessimistic (P) value. The PERT mean is (O + 4M + P) / 6 and a rough standard deviation is (P - O) / 6; present the result as a range rather than a single promise."
+    },
+    {
+      "q": "How do you calculate CPI and SPI in earned value management?",
+      "a": "CPI is earned value divided by actual cost (EV / AC) and SPI is earned value divided by planned value (EV / PV). A value below 1 means over cost or behind schedule, and BAC / CPI gives one common estimate at completion."
+    },
+    {
+      "q": "What should a weekly project status report include?",
+      "a": "Lead with the overall RAG rating and any decisions needed from the reader, then milestones with baseline and forecast dates, budget against forecast, the top risks and issues with actions, and what is planned next. Keep it to one page and give a reason and recovery action for every amber or red."
+    },
+    {
+      "q": "How do you prevent scope creep in a project?",
+      "a": "Write a scope statement with clear exclusions and testable acceptance criteria, and agree a change control process at the start. Then route every request that alters the agreed scope through an impact analysis and a decision by the named approver, and report the total effect of approved changes."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project Budget Plan with Contingency Reserve: free agent skill | Project Management Skills</title>
+<meta name="description" content="Builds a bottom-up project budget from the work breakdown and estimates, with labour, non-labour and running costs, a contingency reserve sized from the risk...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/project-management-skills/skill/project-budget-plan/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Project Management Skills">
+<meta property="og:title" content="Project Budget Plan with Contingency Reserve: free agent skill | Project Management Skills">
+<meta property="og:description" content="Builds a bottom-up project budget from the work breakdown and estimates, with labour, non-labour and running costs, a contingency reserve sized from the risk register, a management reserve, a monthly...">
+<meta property="og:url" content="https://asimcreative.github.io/project-management-skills/skill/project-budget-plan/">
+<meta property="og:image" content="https://asimcreative.github.io/project-management-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Project Management Skills: 20 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/project-management-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f4a5c'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/project-management-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Project Budget Plan with Contingency Reserve","name":"Project Budget Plan with Contingency Reserve","description":"Builds a bottom-up project budget from the work breakdown and estimates, with labour, non-labour and running costs, a contingency reserve sized from the risk register, a management reserve, a monthly spend profile and a tracker of committed and actual spend against plan. Use when someone asks \"make a project budget\", \"project budget template\", \"how much will this project cost\", \"project cost estimate\", \"how much contingency should I add\", \"contingency vs management reserve\", \"track project spend\", or the budget is one number with nothing behind it.","url":"https://asimcreative.github.io/project-management-skills/skill/project-budget-plan/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"project budget plan, project-management, project-planning, project-manager, risk-management, risk-register","isPartOf":{"@type":"CreativeWork","name":"Project Management Skills","url":"https://asimcreative.github.io/project-management-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/project-management-skills/skill/project-budget-plan/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Project Management Skills","item":"https://asimcreative.github.io/project-management-skills/"},{"@type":"ListItem","position":2,"name":"Project Budget Plan with Contingency Reserve","item":"https://asimcreative.github.io/project-management-skills/skill/project-budget-plan/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Project Management Skills</a> / Project Budget Plan with Contingency Reserve</nav>
+<h1>Project Budget Plan with Contingency Reserve</h1>
+<p>Builds a bottom-up project budget from the work breakdown and estimates, with labour, non-labour and running costs, a contingency reserve sized from the risk register, a management reserve, a monthly spend profile and a tracker of committed and actual spend against plan. Use when someone asks &quot;make a project budget&quot;, &quot;project budget template&quot;, &quot;how much will this project cost&quot;, &quot;project cost estimate&quot;, &quot;how much contingency should I add&quot;, &quot;contingency vs management reserve&quot;, &quot;track project spend&quot;, or the budget is one number with nothing behind it.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/project-management-skills/blob/main/skills/project-budget-plan/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 20 skills</a></div>
+</div></header>
+<main class="wrap">
+<div class="layout">
+<article class="skill">
+<p>A project budget that is one number with no workings cannot be defended when someone asks to cut it, and cannot be tracked once spending starts. This skill builds the budget from the bottom up, separates reserves from the base cost, profiles spend over time and sets up a tracker that shows trouble while there is still time to act.</p>
+<h2 id="gather-the-inputs">Gather the inputs</h2>
+<ul><li>Work breakdown structure and effort estimates per work package.</li><li>Rates for each role. Ask the user for the figures their finance team uses: internal day rates, contractor rates, agency quotes. Never invent rates.</li><li>Non-labour items: software licences, hosting, hardware, travel, venue, printing, training, external services, fees.</li><li>Currency, whether tax is included or excluded, and whether the budget is capital or operating spend if the organisation splits them. These rules come from the organisation's finance team; ask, do not assume.</li><li>Any fixed budget ceiling or approval thresholds from the charter.</li></ul>
+<h2 id="cost-structure">Cost structure</h2>
+<pre><code class="language-text">| WBS ID | Item | Type | Basis | Qty | Rate | Cost | Notes / source |
+| 1.2 | Requirements | Labour | BA 8 days + PM 2 days | 10 d | &lt;rate&gt; | ... | rates from finance sheet |
+| 1.4.3 | Billing integration | Labour | Dev 9.5 d (PERT) | 9.5 d | &lt;rate&gt; | ... | estimate v2 |
+| 1.4 | Test environment | Non-labour | Hosting, 4 months | 4 | &lt;monthly&gt; | ... | vendor quote, date |
+| 1.6.2 | Training venue | Non-labour | 2 sessions | 2 | &lt;per day&gt; | ... | to confirm |</code></pre>
+<p>Every line needs a basis and a source. &quot;Vendor quote dated 3 March&quot; lets anyone check it later.</p>
+<h2 id="layers-of-the-budget">Layers of the budget</h2>
+<p>Keep these as separate lines, never buried inside tasks:</p>
+<ol><li><strong>Base estimate:</strong> the sum of all cost lines.</li><li><strong>Contingency reserve:</strong> money for known risks, the ones in the risk register. Size it from those risks, for example the expected cost of each significant risk (probability times cost impact) summed, then reviewed for sense. The project manager usually controls its use within agreed rules.</li><li><strong>Management reserve:</strong> money for unknown problems, held above the project, often by the sponsor. Using it needs approval. Some organisations do not hold one; ask the user.</li></ol>
+<p>The base plus contingency is the figure the project is tracked against. Base plus contingency plus management reserve is the total funding request. Showing the layers stops a common fight: the sponsor seeing padding and cutting it, or the team hiding it inside estimates.</p>
+<h2 id="worked-example-of-contingency">Worked example of contingency</h2>
+<p>Hypothetical risks from a register:</p>
+<div class="table"><table><thead><tr><th>Risk</th><th>Probability</th><th>Cost if it happens</th><th>Expected cost</th></tr></thead><tbody><tr><td>Billing API needs extra work</td><td>40%</td><td>6,000</td><td>2,400</td></tr><tr><td>Extra round of design changes</td><td>30%</td><td>4,000</td><td>1,200</td></tr><tr><td>Test environment costs more than quoted</td><td>20%</td><td>2,000</td><td>400</td></tr><tr><td><strong>Total</strong></td><td></td><td></td><td><strong>4,000</strong></td></tr></tbody></table></div>
+<p>The expected cost is 4,000. If one high-impact risk would sink the project, the user may prefer to cover more of its full cost. This is a judgement for the user and sponsor; present the numbers and let them decide.</p>
+<h2 id="spend-profile">Spend profile</h2>
+<p>Spread each cost line across the months when it will be incurred, following the schedule. The result is a planned spend curve. It tells finance when cash is needed and gives the baseline for tracking. Labour usually follows the resource plan; purchases land when ordered or invoiced, depending on how the organisation records them. Ask which.</p>
+<h2 id="tracking-spend">Tracking spend</h2>
+<p>Track three numbers per line and per month:</p>
+<ul><li><strong>Planned:</strong> from the spend profile.</li><li><strong>Committed:</strong> purchase orders raised and contracts signed but not yet paid.</li><li><strong>Actual:</strong> invoiced or paid, per the finance system.</li></ul>
+<pre><code class="language-text">| Line | Budget | Committed | Actual | Forecast to complete | Forecast at completion | Variance |</code></pre>
+<p>Forecast at completion = actual + committed not yet invoiced + estimate of remaining work. Variance = budget minus forecast at completion. Spending less than plan is not always good news: it often means work is late. Compare spend with progress; the earned-value-analysis skill does this properly.</p>
+<h2 id="traps">Traps</h2>
+<ul><li><strong>Labour treated as free.</strong> Internal staff time is a real cost even if no invoice arrives. Ask whether the organisation charges it to projects.</li><li><strong>Forgotten running costs.</strong> Licences, hosting and support after go-live. Show them separately so the sponsor sees the cost of ownership, not just the build.</li><li><strong>Currency and price drift.</strong> For long projects or foreign suppliers, note the exchange rate and quote date used, and flag the risk.</li><li><strong>Tax confusion.</strong> Mixing amounts with and without sales tax in one sheet. Pick one and label it.</li><li><strong>Contingency spent on scope.</strong> Contingency is for risks to the agreed scope. New scope needs a change request and new money.</li></ul>
+<h2 id="check-the-budget">Check the budget</h2>
+<ul><li>Every line traces to a WBS item and has a source.</li><li>Base, contingency and management reserve are separate and explained.</li><li>Running costs after go-live are shown.</li><li>The spend profile adds up to the total.</li><li>Assumptions on rates, tax and currency are written at the top.</li></ul>
+<p>The agent prepares the budget and tracker. Raising purchase orders, approving spend or sending figures to finance are the user's actions, taken after they review the numbers.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/project-management-skills --skill project-budget-plan</code></pre><p>Or copy the <code>skills/project-budget-plan</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#gather-the-inputs">Gather the inputs</a></li><li><a href="#cost-structure">Cost structure</a></li><li><a href="#layers-of-the-budget">Layers of the budget</a></li><li><a href="#worked-example-of-contingency">Worked example of contingency</a></li><li><a href="#spend-profile">Spend profile</a></li><li><a href="#tracking-spend">Tracking spend</a></li><li><a href="#traps">Traps</a></li><li><a href="#check-the-budget">Check the budget</a></li></ul></div>
+<div class="box"><h2>More Project Management Skills</h2><ul><li><a href="../change-request-review/">Change Request Impact Analysis and Approval</a></li><li><a href="../critical-path-schedule/">Critical Path Method (CPM) Project Schedule</a></li><li><a href="../earned-value-analysis/">Earned Value Analysis (EVM): CPI, SPI, EAC and TCPI</a></li><li><a href="../issue-and-decision-log/">Issue Log, Decision Log and RAID Log</a></li><li><a href="../lessons-learned-review/">Lessons Learned Review and Project Retrospective</a></li><li><a href="../project-charter-writer/">Project Charter Writer</a></li><li><a href="../project-close-out/">Project Close-Out Checklist and Closure Report</a></li><li><a href="../project-health-check/">Project Health Check and Project Audit</a></li><li><a href="../project-kickoff-plan/">Project Kickoff Meeting Agenda and Plan</a></li><li><a href="../project-plan-baseline/">Project Management Plan and Baseline</a></li><li><a href="../raci-matrix-builder/">RACI Matrix for Project Roles and Responsibilities</a></li><li><a href="../resource-capacity-plan/">Resource Capacity Planning and Resource Levelling</a></li><li><a href="../risk-register/">Project Risk Register and Risk Assessment</a></li><li><a href="../schedule-recovery-plan/">Schedule Recovery Plan for a Late Project</a></li><li><a href="../scope-statement-writer/">Project Scope Statement and Acceptance Criteria</a></li><li><a href="../stakeholder-register/">Stakeholder Register, Analysis and Communication Plan</a></li><li><a href="../status-report-writer/">Project Status Report Writer (RAG Status)</a></li><li><a href="../task-estimation/">Task Estimation with Three-Point and PERT Estimates</a></li><li><a href="../work-breakdown-structure/">Work Breakdown Structure (WBS) and WBS Dictionary</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

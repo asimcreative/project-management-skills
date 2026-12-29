@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Earned Value Analysis (EVM): CPI, SPI, EAC and TCPI: free agent skill | Project Management Skills</title>
+<meta name="description" content="Runs earned value analysis on a project: planned value, earned value and actual cost, then cost and schedule variance, CPI, SPI, estimate at completion,...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/project-management-skills/skill/earned-value-analysis/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Project Management Skills">
+<meta property="og:title" content="Earned Value Analysis (EVM): CPI, SPI, EAC and TCPI: free agent skill | Project Management Skills">
+<meta property="og:description" content="Runs earned value analysis on a project: planned value, earned value and actual cost, then cost and schedule variance, CPI, SPI, estimate at completion, variance at completion and the to-complete...">
+<meta property="og:url" content="https://asimcreative.github.io/project-management-skills/skill/earned-value-analysis/">
+<meta property="og:image" content="https://asimcreative.github.io/project-management-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Project Management Skills: 20 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/project-management-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f4a5c'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/project-management-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Earned Value Analysis (EVM): CPI, SPI, EAC and TCPI","name":"Earned Value Analysis (EVM): CPI, SPI, EAC and TCPI","description":"Runs earned value analysis on a project: planned value, earned value and actual cost, then cost and schedule variance, CPI, SPI, estimate at completion, variance at completion and the to-complete performance index, with a worked example, a plain reading of what the numbers mean and where they mislead. Use when someone asks \"earned value\", \"EVM\", \"earned value management formulas\", \"calculate CPI and SPI\", \"are we over budget for the work done\", \"estimate at completion\", \"EAC formula\", \"TCPI\", or spend and progress look fine separately but nobody can tell if the project is on track.","url":"https://asimcreative.github.io/project-management-skills/skill/earned-value-analysis/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"earned value analysis, project-management, project-planning, project-manager, risk-management, risk-register","isPartOf":{"@type":"CreativeWork","name":"Project Management Skills","url":"https://asimcreative.github.io/project-management-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/project-management-skills/skill/earned-value-analysis/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Project Management Skills","item":"https://asimcreative.github.io/project-management-skills/"},{"@type":"ListItem","position":2,"name":"Earned Value Analysis (EVM): CPI, SPI, EAC and TCPI","item":"https://asimcreative.github.io/project-management-skills/skill/earned-value-analysis/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Project Management Skills</a> / Earned Value Analysis (EVM): CPI, SPI, EAC and TCPI</nav>
+<h1>Earned Value Analysis (EVM): CPI, SPI, EAC and TCPI</h1>
+<p>Runs earned value analysis on a project: planned value, earned value and actual cost, then cost and schedule variance, CPI, SPI, estimate at completion, variance at completion and the to-complete performance index, with a worked example, a plain reading of what the numbers mean and where they mislead. Use when someone asks &quot;earned value&quot;, &quot;EVM&quot;, &quot;earned value management formulas&quot;, &quot;calculate CPI and SPI&quot;, &quot;are we over budget for the work done&quot;, &quot;estimate at completion&quot;, &quot;EAC formula&quot;, &quot;TCPI&quot;, or spend and progress look fine separately but nobody can tell if the project is on track.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/project-management-skills/blob/main/skills/earned-value-analysis/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 20 skills</a></div>
+</div></header>
+<main class="wrap">
+<div class="layout">
+<article class="skill">
+<p>Spend against budget alone says little. Spending 40% of the budget could be fine or terrible depending on how much work is actually done. Earned value puts money, time and progress on one scale, so the project can see early whether it is getting the work it is paying for. This skill calculates the measures, reads them honestly and points out where they mislead.</p>
+<h2 id="the-three-base-numbers">The three base numbers</h2>
+<p>All in money, at a status date:</p>
+<ul><li><strong>PV, planned value:</strong> the budgeted cost of the work that was scheduled to be done by now. From the baseline spend profile.</li><li><strong>EV, earned value:</strong> the budgeted cost of the work actually done by now. Sum of (budget of each work package times its percent complete).</li><li><strong>AC, actual cost:</strong> what the work done so far has really cost, from the finance records, including internal labour if the project tracks it.</li></ul>
+<p>Also needed: <strong>BAC, budget at completion</strong>, the total baseline budget (base plus contingency, or base only; state which and be consistent).</p>
+<h2 id="measuring-percent-complete">Measuring percent complete</h2>
+<p>EV is only as good as the progress measure. Agree a rule per work package before tracking starts:</p>
+<ul><li><strong>0/100:</strong> no credit until finished. Strict; good for short packages.</li><li><strong>50/50:</strong> half when started, half when finished. Simple, for packages of one or two reporting periods.</li><li><strong>Milestone weights:</strong> set shares for defined steps (design done 30%, built 70%, tested 100%).</li><li><strong>Units complete:</strong> records migrated, pages built, sessions delivered, when the work is countable.</li></ul>
+<p>Avoid asking people &quot;how far along are you?&quot; Self-reported percentages drift to 90% and stay there.</p>
+<h2 id="formulas">Formulas</h2>
+<pre><code class="language-text">CV  = EV - AC              cost variance (negative = over cost for work done)
+SV  = EV - PV              schedule variance in money (negative = behind)
+CPI = EV / AC              cost performance index (below 1 = over cost)
+SPI = EV / PV              schedule performance index (below 1 = behind)
+
+EAC (current cost rate continues)   = BAC / CPI
+EAC (rest goes to plan)             = AC + (BAC - EV)
+EAC (cost and schedule both weigh)  = AC + (BAC - EV) / (CPI x SPI)
+ETC = EAC - AC             estimate to complete
+VAC = BAC - EAC            variance at completion
+TCPI = (BAC - EV) / (BAC - AC)   CPI needed on remaining work to finish on budget
+TCPI = (BAC - EV) / (EAC - AC)   use this one once the sponsor has approved a new EAC</code></pre>
+<p>Check before trusting any result: EV can never exceed BAC, and PV at the planned finish date equals BAC when both are measured the same way (with or without contingency). If either fails, the inputs are wrong, not the project.</p>
+<h2 id="worked-example">Worked example</h2>
+<p>Hypothetical project. BAC = 100,000. Status at end of month 4:</p>
+<ul><li>PV = 40,000 (40% of the work was planned by now)</li><li>EV = 32,000 (work worth 32% of the budget is done)</li><li>AC = 38,000</li></ul>
+<p>Results:</p>
+<ul><li>CV = 32,000 - 38,000 = -6,000. The done work cost 6,000 more than budgeted.</li><li>SV = 32,000 - 40,000 = -8,000. Behind by work worth 8,000.</li><li>CPI = 32,000 / 38,000 = 0.842 (shown as 0.84). Each unit of money spent produced 0.84 units of planned work. Keep three decimals in the working and round only in the report, or the EACs below drift.</li><li>SPI = 32,000 / 40,000 = 0.80. Work is done at 80% of the planned rate.</li><li>EAC if the cost rate continues = 100,000 / 0.842 = about 118,750 (exactly BAC x AC / EV). VAC = 100,000 - 118,750 = about -18,750.</li><li>EAC if the rest goes to plan = 38,000 + 68,000 = 106,000.</li><li>EAC with cost and schedule pressure: CPI x SPI = 0.842 x 0.80 = 0.674, so EAC = 38,000 + 68,000 / 0.674 = about 138,900.</li><li>TCPI = 68,000 / 62,000 = 1.10. To finish on 100,000, the remaining work must be done 10% more efficiently than planned, while the project has so far run at 0.84.</li></ul>
+<p>Present the EACs as a range (here roughly 106,000 to 139,000) and explain which assumption each one makes. Choose the one that fits the cause: a one-off problem that is now fixed suits &quot;rest goes to plan&quot;; a systemic issue such as underestimated work suits the CPI-based forecast.</p>
+<h2 id="reading-the-numbers">Reading the numbers</h2>
+<ul><li>A TCPI well above the CPI achieved so far means finishing on budget is unlikely without changing scope, approach or budget. Say so plainly.</li><li>A poor CPI rarely corrects itself without a change in how the work is done. Treat it as a signal to find the cause and act, not to wait for the numbers to recover.</li><li>SPI is measured in money, not days. Near the end of a late project it drifts back to 1.0 because all the planned value is eventually earned. For schedule forecasts late in a project, use the schedule itself, or the earned schedule method if the user knows it.</li><li>SPI does not know about the critical path. An SPI of 1.0 can hide a late critical task offset by early non-critical work. Check the schedule alongside it.</li><li>Look at trends over several periods, not one reading. One month of noise is not a trend.</li></ul>
+<h2 id="traps">Traps</h2>
+<ul><li><strong>Accrual gaps.</strong> Work done but not yet invoiced makes AC look low and CPI look good. Include committed costs for done work or note the gap.</li><li><strong>Baseline changes.</strong> If an approved change added scope, rebaseline PV and BAC. Otherwise variances mix true performance with scope changes.</li><li><strong>Contingency in BAC.</strong> Be consistent. Including it hides early overspend; excluding it may make the forecast look worse than the funding.</li><li><strong>Package too large.</strong> A package lasting months with a 0/100 rule shows no EV until the end. Break it down.</li></ul>
+<h2 id="output">Output</h2>
+<p>Give a table of PV, EV, AC, CV, SV, CPI, SPI for this period and earlier periods if available, the EAC range with each assumption explained, the TCPI, and a three to five line summary in plain words for the status report. If the numbers suggest asking the sponsor for budget, scope or time, draft the case for the user to decide on; the agent does not send it.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/project-management-skills --skill earned-value-analysis</code></pre><p>Or copy the <code>skills/earned-value-analysis</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#the-three-base-numbers">The three base numbers</a></li><li><a href="#measuring-percent-complete">Measuring percent complete</a></li><li><a href="#formulas">Formulas</a></li><li><a href="#worked-example">Worked example</a></li><li><a href="#reading-the-numbers">Reading the numbers</a></li><li><a href="#traps">Traps</a></li><li><a href="#output">Output</a></li></ul></div>
+<div class="box"><h2>More Project Management Skills</h2><ul><li><a href="../change-request-review/">Change Request Impact Analysis and Approval</a></li><li><a href="../critical-path-schedule/">Critical Path Method (CPM) Project Schedule</a></li><li><a href="../issue-and-decision-log/">Issue Log, Decision Log and RAID Log</a></li><li><a href="../lessons-learned-review/">Lessons Learned Review and Project Retrospective</a></li><li><a href="../project-budget-plan/">Project Budget Plan with Contingency Reserve</a></li><li><a href="../project-charter-writer/">Project Charter Writer</a></li><li><a href="../project-close-out/">Project Close-Out Checklist and Closure Report</a></li><li><a href="../project-health-check/">Project Health Check and Project Audit</a></li><li><a href="../project-kickoff-plan/">Project Kickoff Meeting Agenda and Plan</a></li><li><a href="../project-plan-baseline/">Project Management Plan and Baseline</a></li><li><a href="../raci-matrix-builder/">RACI Matrix for Project Roles and Responsibilities</a></li><li><a href="../resource-capacity-plan/">Resource Capacity Planning and Resource Levelling</a></li><li><a href="../risk-register/">Project Risk Register and Risk Assessment</a></li><li><a href="../schedule-recovery-plan/">Schedule Recovery Plan for a Late Project</a></li><li><a href="../scope-statement-writer/">Project Scope Statement and Acceptance Criteria</a></li><li><a href="../stakeholder-register/">Stakeholder Register, Analysis and Communication Plan</a></li><li><a href="../status-report-writer/">Project Status Report Writer (RAG Status)</a></li><li><a href="../task-estimation/">Task Estimation with Three-Point and PERT Estimates</a></li><li><a href="../work-breakdown-structure/">Work Breakdown Structure (WBS) and WBS Dictionary</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

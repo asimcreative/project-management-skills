@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Critical Path Method (CPM) Project Schedule: free agent skill | Project Management Skills</title>
+<meta name="description" content="Builds a project schedule from tasks, durations and dependencies, runs the forward and backward pass to find the critical path and total float, handles lags...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/project-management-skills/skill/critical-path-schedule/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Project Management Skills">
+<meta property="og:title" content="Critical Path Method (CPM) Project Schedule: free agent skill | Project Management Skills">
+<meta property="og:description" content="Builds a project schedule from tasks, durations and dependencies, runs the forward and backward pass to find the critical path and total float, handles lags and link types, sets milestones and...">
+<meta property="og:url" content="https://asimcreative.github.io/project-management-skills/skill/critical-path-schedule/">
+<meta property="og:image" content="https://asimcreative.github.io/project-management-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Project Management Skills: 20 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/project-management-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f4a5c'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/project-management-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Critical Path Method (CPM) Project Schedule","name":"Critical Path Method (CPM) Project Schedule","description":"Builds a project schedule from tasks, durations and dependencies, runs the forward and backward pass to find the critical path and total float, handles lags and link types, sets milestones and produces a Gantt-ready table on a real working calendar. Use when someone asks \"make a project timeline\", \"build a project schedule\", \"what is the critical path\", \"how to calculate float\", \"critical path method example\", \"Gantt chart for this project\", \"when will this finish\", \"which tasks can slip\", or has a task list with estimates and needs dates.","url":"https://asimcreative.github.io/project-management-skills/skill/critical-path-schedule/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"critical path schedule, project-management, project-planning, project-manager, risk-management, risk-register","isPartOf":{"@type":"CreativeWork","name":"Project Management Skills","url":"https://asimcreative.github.io/project-management-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/project-management-skills/skill/critical-path-schedule/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Project Management Skills","item":"https://asimcreative.github.io/project-management-skills/"},{"@type":"ListItem","position":2,"name":"Critical Path Method (CPM) Project Schedule","item":"https://asimcreative.github.io/project-management-skills/skill/critical-path-schedule/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Project Management Skills</a> / Critical Path Method (CPM) Project Schedule</nav>
+<h1>Critical Path Method (CPM) Project Schedule</h1>
+<p>Builds a project schedule from tasks, durations and dependencies, runs the forward and backward pass to find the critical path and total float, handles lags and link types, sets milestones and produces a Gantt-ready table on a real working calendar. Use when someone asks &quot;make a project timeline&quot;, &quot;build a project schedule&quot;, &quot;what is the critical path&quot;, &quot;how to calculate float&quot;, &quot;critical path method example&quot;, &quot;Gantt chart for this project&quot;, &quot;when will this finish&quot;, &quot;which tasks can slip&quot;, or has a task list with estimates and needs dates.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/project-management-skills/blob/main/skills/critical-path-schedule/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 20 skills</a></div>
+</div></header>
+<main class="wrap">
+<div class="layout">
+<article class="skill">
+<p>A schedule is more than tasks with dates. It is a network of dependencies, and its finish date is set by the longest chain through that network: the critical path. Any delay on that chain delays the project; tasks off it have float and can slip a little without harm. This skill builds the network, finds the path and turns it into dates people can plan around.</p>
+<h2 id="what-to-gather">What to gather</h2>
+<ul><li>Task list, ideally from a work breakdown structure, with IDs.</li><li>Duration for each task in working days (not effort; see the task-estimation skill if only effort is known).</li><li>Dependencies: which tasks must finish (or start) before each task can begin.</li><li>Who does each task, so one person is not booked on two things at once.</li><li>Project start date, working days per week, public holidays and known leave. Holidays differ by country and region; ask the user which calendar applies.</li><li>Fixed dates: contract deadlines, events, vendor delivery dates.</li></ul>
+<h2 id="dependency-types">Dependency types</h2>
+<ul><li><strong>Finish to start (FS):</strong> B starts after A finishes. The normal case; use it unless there is a reason not to.</li><li><strong>Start to start (SS):</strong> B can start once A starts. Example: testing starts when build starts, on a rolling basis.</li><li><strong>Finish to finish (FF):</strong> B cannot finish until A finishes.</li><li><strong>Lag:</strong> a wait between tasks, such as 5 days for paint to dry or a review window. Write lags explicitly instead of inflating task durations.</li><li><strong>Lead:</strong> B starts before A finishes (negative lag). Use sparingly; it hides risk.</li></ul>
+<p>Every task except the first should have a predecessor, and every task except the last a successor. A task with no successor is a loose end: its late finish defaults to the project end, so it shows large float and a slip on it never appears to move anything, even when it really feeds a later task.</p>
+<h2 id="forward-and-backward-pass">Forward and backward pass</h2>
+<pre><code class="language-text">Forward pass (earliest dates):
+  ES = latest EF of all predecessors (0 for the first task)
+  EF = ES + duration
+
+Backward pass (latest dates):
+  LF = earliest LS of all successors (project finish for the last task)
+  LS = LF - duration
+
+Total float = LS - ES   (zero float = critical)
+
+With lags and other link types (forward pass):
+  FS + lag:  ES(B) = EF(A) + lag
+  SS + lag:  ES(B) = ES(A) + lag
+  FF + lag:  EF(B) = EF(A) + lag, then ES(B) = EF(B) - duration
+  Take the latest result across all of B's links.</code></pre>
+<p>The pass uses offsets: ES 0 means the start of working day 1, and EF 5 means the end of working day 5. A task with ES 5 starts on day 6. Mixing this up with &quot;starts on day 5&quot; is a common off-by-one error in hand-built schedules; say which convention the table uses.</p>
+<h2 id="worked-example">Worked example</h2>
+<p>Hypothetical project, durations in working days, all links finish to start.</p>
+<div class="table"><table><thead><tr><th>ID</th><th>Task</th><th>Dur</th><th>Pred</th><th>ES</th><th>EF</th><th>LS</th><th>LF</th><th>Float</th></tr></thead><tbody><tr><td>A</td><td>Requirements</td><td>5</td><td>none</td><td>0</td><td>5</td><td>0</td><td>5</td><td>0</td></tr><tr><td>B</td><td>Design</td><td>6</td><td>A</td><td>5</td><td>11</td><td>5</td><td>11</td><td>0</td></tr><tr><td>C</td><td>Backend build</td><td>10</td><td>A</td><td>5</td><td>15</td><td>9</td><td>19</td><td>4</td></tr><tr><td>D</td><td>Frontend build</td><td>8</td><td>B</td><td>11</td><td>19</td><td>11</td><td>19</td><td>0</td></tr><tr><td>E</td><td>Integration testing</td><td>4</td><td>C, D</td><td>19</td><td>23</td><td>19</td><td>23</td><td>0</td></tr><tr><td>F</td><td>Training prep</td><td>3</td><td>B</td><td>11</td><td>14</td><td>20</td><td>23</td><td>9</td></tr><tr><td>G</td><td>Go-live</td><td>1</td><td>E, F</td><td>23</td><td>24</td><td>23</td><td>24</td><td>0</td></tr></tbody></table></div>
+<p>Critical path: A, B, D, E, G = 24 working days. Backend build has 4 days of float; training prep has 9. If design slips by 2 days, go-live slips by 2. If the backend slips by 3, nothing moves; by 5, go-live moves 1 day and the backend joins the critical path.</p>
+<p>Day numbers are offsets from the start date. Convert them to calendar dates using the agreed working calendar, skipping weekends and holidays.</p>
+<h2 id="resources-change-the-answer">Resources change the answer</h2>
+<p>The calculation above assumes unlimited people. If the same developer does both backend and frontend, they cannot run in parallel and the real path is longer. After the pass, check each person's assignments for overlap. Where one person is double booked, either sequence their tasks (adding a dependency) or find more capacity. The resulting resource-constrained path is the one to commit to. Point the user to the resource-capacity-plan skill for detailed levelling.</p>
+<h2 id="milestones">Milestones</h2>
+<p>Add zero-duration milestones for events that matter to stakeholders: design approved, build complete, testing passed, go-live. Report progress against milestones; few sponsors want to read task-level dates.</p>
+<h2 id="buffers">Buffers</h2>
+<p>A schedule with every task at its most likely duration will usually finish late. Rather than padding each task, add a visible buffer before key milestones or the end date, sized from the estimate ranges and the risk register. Say plainly which date is the target and which includes buffer.</p>
+<h2 id="sanity-checks">Sanity checks</h2>
+<ul><li>No circular dependencies.</li><li>No task without a predecessor or successor, apart from start and finish.</li><li>No hard-coded start dates on tasks that should follow dependencies; fixed dates break the logic when things change.</li><li>Long tasks (several weeks) are broken down so slippage is seen early.</li><li>The critical path makes sense to the team. If it runs through a trivial task, a dependency is probably wrong.</li><li>Near-critical paths (float of a day or two) are listed too, since they can become critical quickly.</li></ul>
+<h2 id="output">Output</h2>
+<p>Give the table above for the user's tasks, the critical path in words, the finish date on the chosen calendar, the near-critical tasks, and resource clashes found. Offer a table with ID, name, start, finish, predecessors and owner columns that imports into common spreadsheet or scheduling tools. The agent does not change dates in a shared plan or notify the team without the user's OK.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/project-management-skills --skill critical-path-schedule</code></pre><p>Or copy the <code>skills/critical-path-schedule</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#what-to-gather">What to gather</a></li><li><a href="#dependency-types">Dependency types</a></li><li><a href="#forward-and-backward-pass">Forward and backward pass</a></li><li><a href="#worked-example">Worked example</a></li><li><a href="#resources-change-the-answer">Resources change the answer</a></li><li><a href="#milestones">Milestones</a></li><li><a href="#buffers">Buffers</a></li><li><a href="#sanity-checks">Sanity checks</a></li><li><a href="#output">Output</a></li></ul></div>
+<div class="box"><h2>More Project Management Skills</h2><ul><li><a href="../change-request-review/">Change Request Impact Analysis and Approval</a></li><li><a href="../earned-value-analysis/">Earned Value Analysis (EVM): CPI, SPI, EAC and TCPI</a></li><li><a href="../issue-and-decision-log/">Issue Log, Decision Log and RAID Log</a></li><li><a href="../lessons-learned-review/">Lessons Learned Review and Project Retrospective</a></li><li><a href="../project-budget-plan/">Project Budget Plan with Contingency Reserve</a></li><li><a href="../project-charter-writer/">Project Charter Writer</a></li><li><a href="../project-close-out/">Project Close-Out Checklist and Closure Report</a></li><li><a href="../project-health-check/">Project Health Check and Project Audit</a></li><li><a href="../project-kickoff-plan/">Project Kickoff Meeting Agenda and Plan</a></li><li><a href="../project-plan-baseline/">Project Management Plan and Baseline</a></li><li><a href="../raci-matrix-builder/">RACI Matrix for Project Roles and Responsibilities</a></li><li><a href="../resource-capacity-plan/">Resource Capacity Planning and Resource Levelling</a></li><li><a href="../risk-register/">Project Risk Register and Risk Assessment</a></li><li><a href="../schedule-recovery-plan/">Schedule Recovery Plan for a Late Project</a></li><li><a href="../scope-statement-writer/">Project Scope Statement and Acceptance Criteria</a></li><li><a href="../stakeholder-register/">Stakeholder Register, Analysis and Communication Plan</a></li><li><a href="../status-report-writer/">Project Status Report Writer (RAG Status)</a></li><li><a href="../task-estimation/">Task Estimation with Three-Point and PERT Estimates</a></li><li><a href="../work-breakdown-structure/">Work Breakdown Structure (WBS) and WBS Dictionary</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

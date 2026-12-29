@@ -1,0 +1,21 @@
+{
+  "name": "project-management-skills",
+  "description": "Project managers who need a charter, a WBS, a critical path schedule, a risk register, earned value and honest status reports. 20 skills.",
+  "author": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "homepage": "https://asimcreative.github.io/project-management-skills/",
+  "repository": "https://github.com/asimcreative/project-management-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "project-management",
+    "project-planning",
+    "project-manager"
+  ]
+}

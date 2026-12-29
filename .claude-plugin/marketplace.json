@@ -1,0 +1,16 @@
+{
+  "name": "project-management-skills",
+  "description": "Project managers who need a charter, a WBS, a critical path schedule, a risk register, earned value and honest status reports. 20 skills.",
+  "owner": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "plugins": [
+    {
+      "name": "project-management-skills",
+      "source": "./",
+      "description": "Project managers who need a charter, a WBS, a critical path schedule, a risk register, earned value and honest status reports. 20 skills.",
+      "category": "productivity"
+    }
+  ]
+}
